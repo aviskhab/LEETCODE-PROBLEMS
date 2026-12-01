@@ -74,6 +74,7 @@ Happy Coding! 💻
 | [0032-longest-valid-parentheses](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0042-trapping-rain-water) |
 | [0071-simplify-path](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0071-simplify-path) |
+| [0084-largest-rectangle-in-histogram](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0084-largest-rectangle-in-histogram) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -111,6 +112,7 @@ Happy Coding! 💻
 | [0078-subsets](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0079-word-search) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0081-search-in-rotated-sorted-array-ii) |
+| [0084-largest-rectangle-in-histogram](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0084-largest-rectangle-in-histogram) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1254-number-of-closed-islands](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1254-number-of-closed-islands) |
@@ -237,6 +239,7 @@ Happy Coding! 💻
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0042-trapping-rain-water) |
+| [0084-largest-rectangle-in-histogram](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0084-largest-rectangle-in-histogram) |
 ## Sorting
 |  |
 | ------- |
@@ -365,4 +368,8 @@ Happy Coding! 💻
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1201-ugly-number-iii) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0084-largest-rectangle-in-histogram) |
 <!---LeetCode Topics End-->
