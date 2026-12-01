@@ -110,6 +110,7 @@ Happy Coding! 💻
 | [0075-sort-colors](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0079-word-search) |
+| [0081-search-in-rotated-sorted-array-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1254-number-of-closed-islands](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1254-number-of-closed-islands) |
@@ -131,6 +132,7 @@ Happy Coding! 💻
 | [0035-search-insert-position](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0069-sqrtx) |
 | [0074-search-a-2d-matrix](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0074-search-a-2d-matrix) |
+| [0081-search-in-rotated-sorted-array-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [1201-ugly-number-iii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3934-smallest-unique-subarray](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3934-smallest-unique-subarray) |
