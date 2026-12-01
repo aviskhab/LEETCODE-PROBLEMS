@@ -66,6 +66,7 @@ Happy Coding! 💻
 | [0064-minimum-path-sum](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0072-edit-distance) |
+| [0085-maximal-rectangle](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0085-maximal-rectangle) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 ## Stack
@@ -75,6 +76,7 @@ Happy Coding! 💻
 | [0042-trapping-rain-water](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0042-trapping-rain-water) |
 | [0071-simplify-path](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0071-simplify-path) |
 | [0084-largest-rectangle-in-histogram](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0084-largest-rectangle-in-histogram) |
+| [0085-maximal-rectangle](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0085-maximal-rectangle) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -113,6 +115,7 @@ Happy Coding! 💻
 | [0079-word-search](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0079-word-search) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0084-largest-rectangle-in-histogram](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0084-largest-rectangle-in-histogram) |
+| [0085-maximal-rectangle](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0085-maximal-rectangle) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1254-number-of-closed-islands](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1254-number-of-closed-islands) |
@@ -189,6 +192,7 @@ Happy Coding! 💻
 | [0073-set-matrix-zeroes](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0074-search-a-2d-matrix) |
 | [0079-word-search](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0079-word-search) |
+| [0085-maximal-rectangle](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0085-maximal-rectangle) |
 | [1254-number-of-closed-islands](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1254-number-of-closed-islands) |
 ## Backtracking
 |  |
@@ -240,6 +244,7 @@ Happy Coding! 💻
 | ------- |
 | [0042-trapping-rain-water](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0084-largest-rectangle-in-histogram) |
+| [0085-maximal-rectangle](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0085-maximal-rectangle) |
 ## Sorting
 |  |
 | ------- |
