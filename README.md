@@ -151,6 +151,7 @@ Happy Coding! 💻
 | ------- |
 | [0067-add-binary](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0067-add-binary) |
 | [0078-subsets](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0078-subsets) |
+| [0089-gray-code](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0089-gray-code) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3644-maximum-k-to-sort-a-permutation) |
 ## Math
 |  |
@@ -164,6 +165,7 @@ Happy Coding! 💻
 | [0067-add-binary](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0070-climbing-stairs) |
+| [0089-gray-code](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0089-gray-code) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1201-ugly-number-iii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1201-ugly-number-iii) |
@@ -213,6 +215,7 @@ Happy Coding! 💻
 | [0077-combinations](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0079-word-search) |
+| [0089-gray-code](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0089-gray-code) |
 ## Algorithm X
 |  |
 | ------- |
