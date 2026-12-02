@@ -244,6 +244,7 @@ Happy Coding! 💻
 | [0061-rotate-list](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0061-rotate-list) |
 | [0075-sort-colors](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0075-sort-colors) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
+| [0086-partition-list](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0086-partition-list) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Monotonic Stack
 |  |
@@ -314,6 +315,7 @@ Happy Coding! 💻
 | [0061-rotate-list](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0061-rotate-list) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0083-remove-duplicates-from-sorted-list) |
+| [0086-partition-list](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0086-partition-list) |
 ## Combinatorics
 |  |
 | ------- |
