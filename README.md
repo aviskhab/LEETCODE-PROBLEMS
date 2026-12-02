@@ -120,6 +120,7 @@ Happy Coding! 💻
 | [0084-largest-rectangle-in-histogram](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0085-maximal-rectangle) |
 | [0088-merge-sorted-array](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0088-merge-sorted-array) |
+| [0090-subsets-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0090-subsets-ii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
@@ -152,6 +153,7 @@ Happy Coding! 💻
 | [0067-add-binary](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0067-add-binary) |
 | [0078-subsets](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0078-subsets) |
 | [0089-gray-code](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0089-gray-code) |
+| [0090-subsets-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0090-subsets-ii) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3644-maximum-k-to-sort-a-permutation) |
 ## Math
 |  |
@@ -216,6 +218,7 @@ Happy Coding! 💻
 | [0078-subsets](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0079-word-search) |
 | [0089-gray-code](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0089-gray-code) |
+| [0090-subsets-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0090-subsets-ii) |
 ## Algorithm X
 |  |
 | ------- |
