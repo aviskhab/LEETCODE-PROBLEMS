@@ -55,6 +55,7 @@ Happy Coding! 💻
 | [2409-count-days-spent-together](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2409-count-days-spent-together) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3884-first-matching-character-from-both-ends](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3884-first-matching-character-from-both-ends) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -260,6 +261,7 @@ Happy Coding! 💻
 | [0086-partition-list](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0086-partition-list) |
 | [0088-merge-sorted-array](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0088-merge-sorted-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [3884-first-matching-character-from-both-ends](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3884-first-matching-character-from-both-ends) |
 ## Monotonic Stack
 |  |
 | ------- |
