@@ -50,6 +50,7 @@ Happy Coding! 💻
 | [0079-word-search](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0079-word-search) |
 | [0087-scramble-string](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0087-scramble-string) |
 | [0091-decode-ways](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0091-decode-ways) |
+| [0093-restore-ip-addresses](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0093-restore-ip-addresses) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2409-count-days-spent-together](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2409-count-days-spent-together) |
@@ -222,6 +223,7 @@ Happy Coding! 💻
 | [0079-word-search](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0079-word-search) |
 | [0089-gray-code](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0089-gray-code) |
 | [0090-subsets-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0090-subsets-ii) |
+| [0093-restore-ip-addresses](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0093-restore-ip-addresses) |
 ## Algorithm X
 |  |
 | ------- |
