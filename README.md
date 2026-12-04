@@ -84,6 +84,7 @@ Happy Coding! 💻
 | [0071-simplify-path](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0071-simplify-path) |
 | [0084-largest-rectangle-in-histogram](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0085-maximal-rectangle) |
+| [0094-binary-tree-inorder-traversal](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0094-binary-tree-inorder-traversal) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -238,6 +239,7 @@ Happy Coding! 💻
 |  |
 | ------- |
 | [0079-word-search](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0079-word-search) |
+| [0094-binary-tree-inorder-traversal](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0094-binary-tree-inorder-traversal) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1254-number-of-closed-islands) |
@@ -327,6 +329,7 @@ Happy Coding! 💻
 ## Tree
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0094-binary-tree-inorder-traversal) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Linked List
 |  |
@@ -418,4 +421,8 @@ Happy Coding! 💻
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Binary Tree
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0094-binary-tree-inorder-traversal) |
 <!---LeetCode Topics End-->
