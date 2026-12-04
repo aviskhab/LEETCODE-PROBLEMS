@@ -248,6 +248,7 @@ Happy Coding! 💻
 | [0094-binary-tree-inorder-traversal](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0098-validate-binary-search-tree) |
 | [0099-recover-binary-search-tree](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0099-recover-binary-search-tree) |
+| [0100-same-tree](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0100-same-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1254-number-of-closed-islands) |
@@ -255,6 +256,7 @@ Happy Coding! 💻
 ## Breadth-First Search
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0100-same-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1254-number-of-closed-islands) |
@@ -342,6 +344,7 @@ Happy Coding! 💻
 | [0096-unique-binary-search-trees](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0098-validate-binary-search-tree) |
 | [0099-recover-binary-search-tree](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0099-recover-binary-search-tree) |
+| [0100-same-tree](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0100-same-tree) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Linked List
 |  |
@@ -441,6 +444,7 @@ Happy Coding! 💻
 | [0096-unique-binary-search-trees](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0098-validate-binary-search-tree) |
 | [0099-recover-binary-search-tree](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0099-recover-binary-search-tree) |
+| [0100-same-tree](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0100-same-tree) |
 ## Binary Search Tree
 |  |
 | ------- |
