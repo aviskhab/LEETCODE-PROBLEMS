@@ -138,6 +138,7 @@ Happy Coding! 💻
 | [1254-number-of-closed-islands](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1254-number-of-closed-islands) |
 | [1352-product-of-the-last-k-numbers](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1352-product-of-the-last-k-numbers) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [2097-valid-arrangement-of-pairs](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2097-valid-arrangement-of-pairs) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2747-count-zero-request-servers) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -255,6 +256,7 @@ Happy Coding! 💻
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1254-number-of-closed-islands) |
+| [2097-valid-arrangement-of-pairs](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2097-valid-arrangement-of-pairs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Breadth-First Search
 |  |
@@ -436,6 +438,7 @@ Happy Coding! 💻
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [2097-valid-arrangement-of-pairs](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2097-valid-arrangement-of-pairs) |
 ## Topological Sort
 |  |
 | ------- |
@@ -462,4 +465,16 @@ Happy Coding! 💻
 | [0096-unique-binary-search-trees](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0098-validate-binary-search-tree) |
 | [0099-recover-binary-search-tree](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0099-recover-binary-search-tree) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
