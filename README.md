@@ -264,6 +264,7 @@ Happy Coding! 💻
 | [0100-same-tree](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0102-binary-tree-level-order-traversal) |
+| [0103-binary-tree-zigzag-level-order-traversal](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1254-number-of-closed-islands) |
@@ -355,6 +356,7 @@ Happy Coding! 💻
 | [0100-same-tree](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0102-binary-tree-level-order-traversal) |
+| [0103-binary-tree-zigzag-level-order-traversal](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Linked List
 |  |
@@ -458,6 +460,7 @@ Happy Coding! 💻
 | [0100-same-tree](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0102-binary-tree-level-order-traversal) |
+| [0103-binary-tree-zigzag-level-order-traversal](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 ## Binary Search Tree
 |  |
 | ------- |
