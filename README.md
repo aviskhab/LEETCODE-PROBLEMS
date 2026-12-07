@@ -53,6 +53,7 @@ Happy Coding! 💻
 | [0093-restore-ip-addresses](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0093-restore-ip-addresses) |
 | [0097-interleaving-string](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0097-interleaving-string) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2409-count-days-spent-together](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2409-count-days-spent-together) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
@@ -79,6 +80,7 @@ Happy Coding! 💻
 | [0095-unique-binary-search-trees-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0096-unique-binary-search-trees) |
 | [0097-interleaving-string](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0097-interleaving-string) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 ## Stack
@@ -322,6 +324,7 @@ Happy Coding! 💻
 | [0044-wildcard-matching](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0044-wildcard-matching) |
 | [0045-jump-game-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0055-jump-game) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2567-minimum-score-by-changing-two-elements) |
 ## Recursion
 |  |
