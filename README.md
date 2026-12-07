@@ -262,6 +262,7 @@ Happy Coding! 💻
 | [0101-symmetric-tree](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0110-balanced-binary-tree) |
+| [0111-minimum-depth-of-binary-tree](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0111-minimum-depth-of-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1254-number-of-closed-islands) |
@@ -276,6 +277,7 @@ Happy Coding! 💻
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0107-binary-tree-level-order-traversal-ii) |
+| [0111-minimum-depth-of-binary-tree](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0111-minimum-depth-of-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1254-number-of-closed-islands) |
@@ -380,6 +382,7 @@ Happy Coding! 💻
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0110-balanced-binary-tree](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0110-balanced-binary-tree) |
+| [0111-minimum-depth-of-binary-tree](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0111-minimum-depth-of-binary-tree) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Linked List
 |  |
@@ -492,6 +495,7 @@ Happy Coding! 💻
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0110-balanced-binary-tree](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0110-balanced-binary-tree) |
+| [0111-minimum-depth-of-binary-tree](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0111-minimum-depth-of-binary-tree) |
 ## Binary Search Tree
 |  |
 | ------- |
