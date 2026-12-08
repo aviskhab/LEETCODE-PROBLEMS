@@ -52,6 +52,7 @@ Happy Coding! 💻
 | [0091-decode-ways](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0091-decode-ways) |
 | [0093-restore-ip-addresses](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0093-restore-ip-addresses) |
 | [0097-interleaving-string](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0097-interleaving-string) |
+| [0115-distinct-subsequences](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0115-distinct-subsequences) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2124-check-if-all-as-appears-before-all-bs) |
@@ -80,6 +81,7 @@ Happy Coding! 💻
 | [0095-unique-binary-search-trees-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0096-unique-binary-search-trees) |
 | [0097-interleaving-string](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0097-interleaving-string) |
+| [0115-distinct-subsequences](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0115-distinct-subsequences) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
