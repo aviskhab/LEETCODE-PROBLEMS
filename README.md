@@ -275,6 +275,7 @@ Happy Coding! 💻
 | [0113-path-sum-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0113-path-sum-ii) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0116-populating-next-right-pointers-in-each-node) |
+| [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1254-number-of-closed-islands) |
@@ -292,6 +293,7 @@ Happy Coding! 💻
 | [0111-minimum-depth-of-binary-tree](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0112-path-sum) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0116-populating-next-right-pointers-in-each-node) |
+| [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1254-number-of-closed-islands) |
@@ -401,6 +403,7 @@ Happy Coding! 💻
 | [0113-path-sum-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0113-path-sum-ii) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0116-populating-next-right-pointers-in-each-node) |
+| [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Linked List
 |  |
@@ -413,6 +416,7 @@ Happy Coding! 💻
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0116-populating-next-right-pointers-in-each-node) |
+| [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 ## Combinatorics
 |  |
 | ------- |
@@ -521,6 +525,7 @@ Happy Coding! 💻
 | [0113-path-sum-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0113-path-sum-ii) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0116-populating-next-right-pointers-in-each-node) |
+| [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 ## Binary Search Tree
 |  |
 | ------- |
