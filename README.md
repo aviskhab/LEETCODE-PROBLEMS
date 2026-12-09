@@ -83,6 +83,7 @@ Happy Coding! 💻
 | [0096-unique-binary-search-trees](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0096-unique-binary-search-trees) |
 | [0097-interleaving-string](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0097-interleaving-string) |
 | [0115-distinct-subsequences](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0115-distinct-subsequences) |
+| [0118-pascals-triangle](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0118-pascals-triangle) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -141,6 +142,7 @@ Happy Coding! 💻
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0118-pascals-triangle](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0118-pascals-triangle) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
