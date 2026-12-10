@@ -89,6 +89,7 @@ Happy Coding! 💻
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0124-binary-tree-maximum-path-sum) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -290,6 +291,7 @@ Happy Coding! 💻
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0124-binary-tree-maximum-path-sum) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1254-number-of-closed-islands) |
@@ -420,6 +422,7 @@ Happy Coding! 💻
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0124-binary-tree-maximum-path-sum) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Linked List
 |  |
@@ -542,6 +545,7 @@ Happy Coding! 💻
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0124-binary-tree-maximum-path-sum) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -567,4 +571,8 @@ Happy Coding! 💻
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2301-match-substring-after-replacement) |
+## DP on Trees
+|  |
+| ------- |
+| [0124-binary-tree-maximum-path-sum](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0124-binary-tree-maximum-path-sum) |
 <!---LeetCode Topics End-->
