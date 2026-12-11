@@ -55,6 +55,7 @@ Happy Coding! 💻
 | [0115-distinct-subsequences](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0115-distinct-subsequences) |
 | [0125-valid-palindrome](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0125-valid-palindrome) |
 | [0126-word-ladder-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0126-word-ladder-ii) |
+| [0127-word-ladder](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0127-word-ladder) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2124-check-if-all-as-appears-before-all-bs) |
@@ -228,6 +229,7 @@ Happy Coding! 💻
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0126-word-ladder-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0126-word-ladder-ii) |
+| [0127-word-ladder](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0127-word-ladder) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
 | [2295-replace-elements-in-an-array](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2301-match-substring-after-replacement) |
@@ -316,6 +318,7 @@ Happy Coding! 💻
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0126-word-ladder-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0126-word-ladder-ii) |
+| [0127-word-ladder](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0127-word-ladder) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1254-number-of-closed-islands) |
@@ -587,4 +590,5 @@ Happy Coding! 💻
 |  |
 | ------- |
 | [0126-word-ladder-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0126-word-ladder-ii) |
+| [0127-word-ladder](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
