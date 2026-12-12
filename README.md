@@ -165,6 +165,7 @@ Happy Coding! 💻
 | [0128-longest-consecutive-sequence](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0130-surrounded-regions) |
 | [0134-gas-station](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0134-gas-station) |
+| [0135-candy](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0135-candy) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
@@ -398,6 +399,7 @@ Happy Coding! 💻
 | [0055-jump-game](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0134-gas-station](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0134-gas-station) |
+| [0135-candy](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0135-candy) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
