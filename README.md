@@ -57,6 +57,7 @@ Happy Coding! 💻
 | [0126-word-ladder-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0127-word-ladder) |
 | [0131-palindrome-partitioning](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0131-palindrome-partitioning) |
+| [0132-palindrome-partitioning-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0132-palindrome-partitioning-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2124-check-if-all-as-appears-before-all-bs) |
@@ -96,6 +97,7 @@ Happy Coding! 💻
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0131-palindrome-partitioning](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0131-palindrome-partitioning) |
+| [0132-palindrome-partitioning-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0132-palindrome-partitioning-ii) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
