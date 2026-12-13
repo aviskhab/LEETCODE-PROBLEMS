@@ -59,6 +59,7 @@ Happy Coding! 💻
 | [0131-palindrome-partitioning](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0131-palindrome-partitioning) |
 | [0132-palindrome-partitioning-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0132-palindrome-partitioning-ii) |
 | [0139-word-break](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0140-word-break-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
 | [1844-replace-all-digits-with-characters](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1844-replace-all-digits-with-characters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -101,6 +102,7 @@ Happy Coding! 💻
 | [0131-palindrome-partitioning](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0131-palindrome-partitioning) |
 | [0132-palindrome-partitioning-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0132-palindrome-partitioning-ii) |
 | [0139-word-break](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0140-word-break-ii) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -172,6 +174,7 @@ Happy Coding! 💻
 | [0136-single-number](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0137-single-number-ii) |
 | [0139-word-break](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0140-word-break-ii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
@@ -252,6 +255,7 @@ Happy Coding! 💻
 | [0133-clone-graph](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0133-clone-graph) |
 | [0138-copy-list-with-random-pointer](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0138-copy-list-with-random-pointer) |
 | [0139-word-break](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0140-word-break-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
 | [2295-replace-elements-in-an-array](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2301-match-substring-after-replacement) |
@@ -295,6 +299,7 @@ Happy Coding! 💻
 | [0113-path-sum-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0113-path-sum-ii) |
 | [0126-word-ladder-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0126-word-ladder-ii) |
 | [0131-palindrome-partitioning](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0131-palindrome-partitioning) |
+| [0140-word-break-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0140-word-break-ii) |
 ## Algorithm X
 |  |
 | ------- |
@@ -511,6 +516,7 @@ Happy Coding! 💻
 | ------- |
 | [0070-climbing-stairs](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0070-climbing-stairs) |
 | [0139-word-break](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0140-word-break-ii) |
 ## Enumeration
 |  |
 | ------- |
@@ -635,6 +641,7 @@ Happy Coding! 💻
 |  |
 | ------- |
 | [0139-word-break](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0140-word-break-ii) |
 ## Brute-Force Search
 |  |
 | ------- |
