@@ -167,6 +167,7 @@ Happy Coding! 💻
 | [0130-surrounded-regions](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0130-surrounded-regions) |
 | [0134-gas-station](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0134-gas-station) |
 | [0135-candy](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0135-candy) |
+| [0136-single-number](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0136-single-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
@@ -205,6 +206,7 @@ Happy Coding! 💻
 | [0078-subsets](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0078-subsets) |
 | [0089-gray-code](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0089-gray-code) |
 | [0090-subsets-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0090-subsets-ii) |
+| [0136-single-number](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0136-single-number) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3644-maximum-k-to-sort-a-permutation) |
 ## Math
 |  |
