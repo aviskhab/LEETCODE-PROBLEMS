@@ -247,6 +247,7 @@ Happy Coding! 💻
 | [0127-word-ladder](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0127-word-ladder) |
 | [0128-longest-consecutive-sequence](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0128-longest-consecutive-sequence) |
 | [0133-clone-graph](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0133-clone-graph) |
+| [0138-copy-list-with-random-pointer](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0138-copy-list-with-random-pointer) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
 | [2295-replace-elements-in-an-array](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2301-match-substring-after-replacement) |
@@ -478,6 +479,7 @@ Happy Coding! 💻
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
+| [0138-copy-list-with-random-pointer](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0138-copy-list-with-random-pointer) |
 ## Combinatorics
 |  |
 | ------- |
