@@ -258,6 +258,7 @@ Happy Coding! 💻
 | [0138-copy-list-with-random-pointer](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0138-copy-list-with-random-pointer) |
 | [0139-word-break](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0140-word-break-ii) |
+| [0141-linked-list-cycle](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0141-linked-list-cycle) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
 | [2295-replace-elements-in-an-array](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2301-match-substring-after-replacement) |
@@ -376,6 +377,7 @@ Happy Coding! 💻
 | [0086-partition-list](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0086-partition-list) |
 | [0088-merge-sorted-array](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0125-valid-palindrome) |
+| [0141-linked-list-cycle](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0141-linked-list-cycle) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3884-first-matching-character-from-both-ends](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3983-subsequence-after-one-replacement) |
@@ -492,6 +494,7 @@ Happy Coding! 💻
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0138-copy-list-with-random-pointer](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0138-copy-list-with-random-pointer) |
+| [0141-linked-list-cycle](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0141-linked-list-cycle) |
 ## Combinatorics
 |  |
 | ------- |
@@ -649,4 +652,8 @@ Happy Coding! 💻
 |  |
 | ------- |
 | [0139-word-break](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0139-word-break) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0141-linked-list-cycle](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0141-linked-list-cycle) |
 <!---LeetCode Topics End-->
