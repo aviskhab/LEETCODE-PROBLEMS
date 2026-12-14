@@ -119,6 +119,7 @@ Happy Coding! 💻
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0143-reorder-list](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0143-reorder-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0144-binary-tree-preorder-traversal) |
+| [0145-binary-tree-postorder-traversal](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0145-binary-tree-postorder-traversal) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
 |  |
@@ -339,6 +340,7 @@ Happy Coding! 💻
 | [0130-surrounded-regions](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0130-surrounded-regions) |
 | [0133-clone-graph](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0133-clone-graph) |
 | [0144-binary-tree-preorder-traversal](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0144-binary-tree-preorder-traversal) |
+| [0145-binary-tree-postorder-traversal](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0145-binary-tree-postorder-traversal) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1254-number-of-closed-islands) |
@@ -488,6 +490,7 @@ Happy Coding! 💻
 | [0124-binary-tree-maximum-path-sum](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0144-binary-tree-preorder-traversal](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0144-binary-tree-preorder-traversal) |
+| [0145-binary-tree-postorder-traversal](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0145-binary-tree-postorder-traversal) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Linked List
 |  |
@@ -620,6 +623,7 @@ Happy Coding! 💻
 | [0124-binary-tree-maximum-path-sum](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0144-binary-tree-preorder-traversal](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0144-binary-tree-preorder-traversal) |
+| [0145-binary-tree-postorder-traversal](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0145-binary-tree-postorder-traversal) |
 ## Binary Search Tree
 |  |
 | ------- |
