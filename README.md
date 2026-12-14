@@ -104,6 +104,7 @@ Happy Coding! 💻
 | [0139-word-break](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0140-word-break-ii) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 ## Stack
@@ -181,6 +182,7 @@ Happy Coding! 💻
 | [1254-number-of-closed-islands](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1254-number-of-closed-islands) |
 | [1352-product-of-the-last-k-numbers](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1352-product-of-the-last-k-numbers) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2295-replace-elements-in-an-array) |
@@ -279,6 +281,7 @@ Happy Coding! 💻
 | [0085-maximal-rectangle](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0085-maximal-rectangle) |
 | [0130-surrounded-regions](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0130-surrounded-regions) |
 | [1254-number-of-closed-islands](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1254-number-of-closed-islands) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Backtracking
 |  |
 | ------- |
