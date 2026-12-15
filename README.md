@@ -185,6 +185,7 @@ Happy Coding! 💻
 | [1254-number-of-closed-islands](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1254-number-of-closed-islands) |
 | [1352-product-of-the-last-k-numbers](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1352-product-of-the-last-k-numbers) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1992-find-all-groups-of-farmland](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2256-minimum-average-difference) |
@@ -286,6 +287,7 @@ Happy Coding! 💻
 | [0085-maximal-rectangle](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0085-maximal-rectangle) |
 | [0130-surrounded-regions](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0130-surrounded-regions) |
 | [1254-number-of-closed-islands](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1254-number-of-closed-islands) |
+| [1992-find-all-groups-of-farmland](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Backtracking
 |  |
@@ -344,6 +346,7 @@ Happy Coding! 💻
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1254-number-of-closed-islands) |
+| [1992-find-all-groups-of-farmland](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2097-valid-arrangement-of-pairs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Breadth-First Search
@@ -366,6 +369,7 @@ Happy Coding! 💻
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1254-number-of-closed-islands) |
+| [1992-find-all-groups-of-farmland](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1992-find-all-groups-of-farmland) |
 ## Union-Find
 |  |
 | ------- |
