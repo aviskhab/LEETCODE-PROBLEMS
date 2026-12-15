@@ -391,6 +391,7 @@ Happy Coding! 💻
 | [0141-linked-list-cycle](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0142-linked-list-cycle-ii) |
 | [0143-reorder-list](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0143-reorder-list) |
+| [0148-sort-list](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0148-sort-list) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3884-first-matching-character-from-both-ends](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3983-subsequence-after-one-replacement) |
@@ -409,6 +410,7 @@ Happy Coding! 💻
 | [0075-sort-colors](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0088-merge-sorted-array) |
 | [0147-insertion-sort-list](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0147-insertion-sort-list) |
+| [0148-sort-list](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0148-sort-list) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -463,6 +465,7 @@ Happy Coding! 💻
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+| [0148-sort-list](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0148-sort-list) |
 ## Quicksort
 |  |
 | ------- |
@@ -516,6 +519,7 @@ Happy Coding! 💻
 | [0143-reorder-list](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0143-reorder-list) |
 | [0146-lru-cache](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0146-lru-cache) |
 | [0147-insertion-sort-list](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0147-insertion-sort-list) |
+| [0148-sort-list](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0148-sort-list) |
 ## Combinatorics
 |  |
 | ------- |
@@ -685,4 +689,8 @@ Happy Coding! 💻
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0146-lru-cache) |
+## Merge Sort
+|  |
+| ------- |
+| [0148-sort-list](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0148-sort-list) |
 <!---LeetCode Topics End-->
