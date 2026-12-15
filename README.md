@@ -264,6 +264,7 @@ Happy Coding! 💻
 | [0140-word-break-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0140-word-break-ii) |
 | [0141-linked-list-cycle](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0142-linked-list-cycle-ii) |
+| [0146-lru-cache](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0146-lru-cache) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
 | [2295-replace-elements-in-an-array](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2301-match-substring-after-replacement) |
@@ -512,6 +513,7 @@ Happy Coding! 💻
 | [0141-linked-list-cycle](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0142-linked-list-cycle-ii) |
 | [0143-reorder-list](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0143-reorder-list) |
+| [0146-lru-cache](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0146-lru-cache) |
 ## Combinatorics
 |  |
 | ------- |
@@ -520,6 +522,7 @@ Happy Coding! 💻
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0146-lru-cache) |
 | [1352-product-of-the-last-k-numbers](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1352-product-of-the-last-k-numbers) |
 ## Data Stream
 |  |
@@ -676,4 +679,8 @@ Happy Coding! 💻
 | ------- |
 | [0141-linked-list-cycle](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0142-linked-list-cycle-ii) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
