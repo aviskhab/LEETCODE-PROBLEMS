@@ -1,0 +1,22 @@
+from typing import List
+
+
+class Solution:
+
+  def findMin(self, nums: List[int]) -> int:
+    left, right = 0, len(nums) - 1
+
+    while left < right:
+      mid = (left + right) // 2
+
+      if nums[mid] > nums[right]:
+        # Minimum is strictly in the right half
+        left = mid + 1
+      elif nums[mid] < nums[right]:
+        # mid could be the minimum, or it lies in the left half
+        right = mid
+      else:
+        # Duplicate at mid and right; safely discard right
+        right -= 1
+
+    return nums[left]
