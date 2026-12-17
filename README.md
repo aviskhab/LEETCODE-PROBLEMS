@@ -282,6 +282,7 @@ Happy Coding! 💻
 | [0142-linked-list-cycle-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0142-linked-list-cycle-ii) |
 | [0146-lru-cache](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0146-lru-cache) |
 | [0149-max-points-on-a-line](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0149-max-points-on-a-line) |
+| [0160-intersection-of-two-linked-lists](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0160-intersection-of-two-linked-lists) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
 | [2295-replace-elements-in-an-array](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2301-match-substring-after-replacement) |
@@ -410,6 +411,7 @@ Happy Coding! 💻
 | [0143-reorder-list](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0143-reorder-list) |
 | [0148-sort-list](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0148-sort-list) |
 | [0151-reverse-words-in-a-string](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0151-reverse-words-in-a-string) |
+| [0160-intersection-of-two-linked-lists](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0160-intersection-of-two-linked-lists) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3884-first-matching-character-from-both-ends](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3983-subsequence-after-one-replacement) |
@@ -538,6 +540,7 @@ Happy Coding! 💻
 | [0146-lru-cache](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0146-lru-cache) |
 | [0147-insertion-sort-list](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0147-insertion-sort-list) |
 | [0148-sort-list](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0148-sort-list) |
+| [0160-intersection-of-two-linked-lists](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0160-intersection-of-two-linked-lists) |
 ## Combinatorics
 |  |
 | ------- |
