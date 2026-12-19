@@ -62,6 +62,7 @@ Happy Coding! 💻
 | [0140-word-break-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0140-word-break-ii) |
 | [0151-reverse-words-in-a-string](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0151-reverse-words-in-a-string) |
 | [0165-compare-version-numbers](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0165-compare-version-numbers) |
+| [0166-fraction-to-recurring-decimal](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0166-fraction-to-recurring-decimal) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
 | [1844-replace-all-digits-with-characters](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -260,6 +261,7 @@ Happy Coding! 💻
 | [0096-unique-binary-search-trees](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0096-unique-binary-search-trees) |
 | [0149-max-points-on-a-line](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0149-max-points-on-a-line) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0166-fraction-to-recurring-decimal](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0166-fraction-to-recurring-decimal) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1201-ugly-number-iii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1201-ugly-number-iii) |
@@ -291,6 +293,7 @@ Happy Coding! 💻
 | [0146-lru-cache](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0146-lru-cache) |
 | [0149-max-points-on-a-line](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0149-max-points-on-a-line) |
 | [0160-intersection-of-two-linked-lists](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0160-intersection-of-two-linked-lists) |
+| [0166-fraction-to-recurring-decimal](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0166-fraction-to-recurring-decimal) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
 | [2295-replace-elements-in-an-array](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2301-match-substring-after-replacement) |
