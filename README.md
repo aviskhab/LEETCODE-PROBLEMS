@@ -63,6 +63,7 @@ Happy Coding! 💻
 | [0151-reverse-words-in-a-string](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0151-reverse-words-in-a-string) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
 | [1844-replace-all-digits-with-characters](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2301-match-substring-after-replacement](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2301-match-substring-after-replacement) |
@@ -197,6 +198,7 @@ Happy Coding! 💻
 | [1254-number-of-closed-islands](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1254-number-of-closed-islands) |
 | [1352-product-of-the-last-k-numbers](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1352-product-of-the-last-k-numbers) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2097-valid-arrangement-of-pairs) |
@@ -417,6 +419,7 @@ Happy Coding! 💻
 | [0151-reverse-words-in-a-string](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0151-reverse-words-in-a-string) |
 | [0160-intersection-of-two-linked-lists](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0160-intersection-of-two-linked-lists) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3983-subsequence-after-one-replacement) |
 ## Monotonic Stack
