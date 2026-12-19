@@ -197,6 +197,7 @@ Happy Coding! 💻
 | [0162-find-peak-element](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0162-find-peak-element) |
 | [0164-maximum-gap](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0164-maximum-gap) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0169-majority-element](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0169-majority-element) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
@@ -298,6 +299,7 @@ Happy Coding! 💻
 | [0149-max-points-on-a-line](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0149-max-points-on-a-line) |
 | [0160-intersection-of-two-linked-lists](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0160-intersection-of-two-linked-lists) |
 | [0166-fraction-to-recurring-decimal](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0166-fraction-to-recurring-decimal) |
+| [0169-majority-element](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0169-majority-element) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
 | [2295-replace-elements-in-an-array](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2301-match-substring-after-replacement) |
@@ -450,6 +452,7 @@ Happy Coding! 💻
 | [0147-insertion-sort-list](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0147-insertion-sort-list) |
 | [0148-sort-list](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0148-sort-list) |
 | [0164-maximum-gap](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0164-maximum-gap) |
+| [0169-majority-element](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0169-majority-element) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -505,6 +508,7 @@ Happy Coding! 💻
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0148-sort-list](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0148-sort-list) |
+| [0169-majority-element](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0169-majority-element) |
 ## Quicksort
 |  |
 | ------- |
@@ -758,4 +762,12 @@ Happy Coding! 💻
 |  |
 | ------- |
 | [0164-maximum-gap](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0164-maximum-gap) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
