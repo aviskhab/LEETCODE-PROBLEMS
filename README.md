@@ -110,6 +110,7 @@ Happy Coding! 💻
 | [0139-word-break](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0140-word-break-ii) |
 | [0152-maximum-product-subarray](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0152-maximum-product-subarray) |
+| [0174-dungeon-game](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0174-dungeon-game) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -201,6 +202,7 @@ Happy Coding! 💻
 | [0164-maximum-gap](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0164-maximum-gap) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0169-majority-element) |
+| [0174-dungeon-game](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0174-dungeon-game) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
@@ -328,6 +330,7 @@ Happy Coding! 💻
 | [0079-word-search](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0079-word-search) |
 | [0085-maximal-rectangle](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0085-maximal-rectangle) |
 | [0130-surrounded-regions](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0130-surrounded-regions) |
+| [0174-dungeon-game](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0174-dungeon-game) |
 | [1254-number-of-closed-islands](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1254-number-of-closed-islands) |
 | [1992-find-all-groups-of-farmland](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2088-count-fertile-pyramids-in-a-land) |
