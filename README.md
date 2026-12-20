@@ -788,4 +788,8 @@ Happy Coding! 💻
 |  |
 | ------- |
 | [0173-binary-search-tree-iterator](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0173-binary-search-tree-iterator) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
