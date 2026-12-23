@@ -266,6 +266,7 @@ Happy Coding! 💻
 | [0136-single-number](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0137-single-number-ii) |
 | [0187-repeated-dna-sequences](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0187-repeated-dna-sequences) |
+| [0190-reverse-bits](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0190-reverse-bits) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3644-maximum-k-to-sort-a-permutation) |
 ## Math
 |  |
@@ -541,6 +542,7 @@ Happy Coding! 💻
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0148-sort-list](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0169-majority-element) |
+| [0190-reverse-bits](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0190-reverse-bits) |
 ## Quicksort
 |  |
 | ------- |
