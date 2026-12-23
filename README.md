@@ -66,6 +66,7 @@ Happy Coding! 💻
 | [0168-excel-sheet-column-title](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0171-excel-sheet-column-number) |
 | [0179-largest-number](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0179-largest-number) |
+| [0187-repeated-dna-sequences](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0187-repeated-dna-sequences) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
 | [1844-replace-all-digits-with-characters](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -261,6 +262,7 @@ Happy Coding! 💻
 | [0090-subsets-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0090-subsets-ii) |
 | [0136-single-number](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0137-single-number-ii) |
+| [0187-repeated-dna-sequences](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0187-repeated-dna-sequences) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3644-maximum-k-to-sort-a-permutation) |
 ## Math
 |  |
@@ -315,6 +317,7 @@ Happy Coding! 💻
 | [0160-intersection-of-two-linked-lists](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0160-intersection-of-two-linked-lists) |
 | [0166-fraction-to-recurring-decimal](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0166-fraction-to-recurring-decimal) |
 | [0169-majority-element](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0169-majority-element) |
+| [0187-repeated-dna-sequences](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0187-repeated-dna-sequences) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
 | [2262-total-appeal-of-a-string](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2295-replace-elements-in-an-array) |
@@ -515,6 +518,7 @@ Happy Coding! 💻
 |  |
 | ------- |
 | [0076-minimum-window-substring](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0076-minimum-window-substring) |
+| [0187-repeated-dna-sequences](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0187-repeated-dna-sequences) |
 | [2747-count-zero-request-servers](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2747-count-zero-request-servers) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -637,6 +641,7 @@ Happy Coding! 💻
 ## Rolling Hash
 |  |
 | ------- |
+| [0187-repeated-dna-sequences](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0187-repeated-dna-sequences) |
 | [3934-smallest-unique-subarray](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3934-smallest-unique-subarray) |
 ## Suffix Array
 |  |
@@ -645,6 +650,7 @@ Happy Coding! 💻
 ## Hash Function
 |  |
 | ------- |
+| [0187-repeated-dna-sequences](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0187-repeated-dna-sequences) |
 | [3934-smallest-unique-subarray](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3934-smallest-unique-subarray) |
 ## Least Common Multiple
 |  |
@@ -815,4 +821,12 @@ Happy Coding! 💻
 | [0183-customers-who-never-order](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0183-customers-who-never-order) |
 | [0184-department-highest-salary](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0184-department-highest-salary) |
 | [0185-department-top-three-salaries](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0185-department-top-three-salaries) |
+## Z Algorithm
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0187-repeated-dna-sequences) |
+## Boyer–Moore String-Search Algorithm
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0187-repeated-dna-sequences) |
 <!---LeetCode Topics End-->
