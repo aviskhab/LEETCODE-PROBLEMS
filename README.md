@@ -289,6 +289,7 @@ Happy Coding! 💻
 | [0171-excel-sheet-column-number](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0171-excel-sheet-column-number) |
 | [0172-factorial-trailing-zeroes](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0172-factorial-trailing-zeroes) |
 | [0189-rotate-array](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0189-rotate-array) |
+| [0319-bulb-switcher](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1201-ugly-number-iii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1201-ugly-number-iii) |
@@ -836,4 +837,8 @@ Happy Coding! 💻
 |  |
 | ------- |
 | [0187-repeated-dna-sequences](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0187-repeated-dna-sequences) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
