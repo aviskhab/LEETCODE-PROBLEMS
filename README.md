@@ -835,6 +835,7 @@ Happy Coding! 💻
 | [0183-customers-who-never-order](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0183-customers-who-never-order) |
 | [0184-department-highest-salary](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0184-department-highest-salary) |
 | [0185-department-top-three-salaries](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0185-department-top-three-salaries) |
+| [0196-delete-duplicate-emails](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0196-delete-duplicate-emails) |
 ## Z Algorithm
 |  |
 | ------- |
