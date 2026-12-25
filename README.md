@@ -216,6 +216,7 @@ Happy Coding! 💻
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0189-rotate-array](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0198-house-robber) |
+| [0200-number-of-islands](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0200-number-of-islands) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
@@ -354,6 +355,7 @@ Happy Coding! 💻
 | [0085-maximal-rectangle](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0085-maximal-rectangle) |
 | [0130-surrounded-regions](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0130-surrounded-regions) |
 | [0174-dungeon-game](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0174-dungeon-game) |
+| [0200-number-of-islands](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0200-number-of-islands) |
 | [1254-number-of-closed-islands](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1254-number-of-closed-islands) |
 | [1992-find-all-groups-of-farmland](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -412,6 +414,7 @@ Happy Coding! 💻
 | [0144-binary-tree-preorder-traversal](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0200-number-of-islands) |
 | [0672-bulb-switcher-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -437,6 +440,7 @@ Happy Coding! 💻
 | [0130-surrounded-regions](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0130-surrounded-regions) |
 | [0133-clone-graph](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0133-clone-graph) |
 | [0199-binary-tree-right-side-view](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0200-number-of-islands) |
 | [0672-bulb-switcher-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -447,6 +451,7 @@ Happy Coding! 💻
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0130-surrounded-regions) |
+| [0200-number-of-islands](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0200-number-of-islands) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1254-number-of-closed-islands) |
 ## Two Pointers
