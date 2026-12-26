@@ -296,6 +296,7 @@ Happy Coding! 💻
 | [0171-excel-sheet-column-number](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0171-excel-sheet-column-number) |
 | [0172-factorial-trailing-zeroes](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0172-factorial-trailing-zeroes) |
 | [0189-rotate-array](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0202-happy-number) |
 | [0319-bulb-switcher](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -332,6 +333,7 @@ Happy Coding! 💻
 | [0166-fraction-to-recurring-decimal](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0166-fraction-to-recurring-decimal) |
 | [0169-majority-element](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0169-majority-element) |
 | [0187-repeated-dna-sequences](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0187-repeated-dna-sequences) |
+| [0202-happy-number](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0202-happy-number) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
 | [2262-total-appeal-of-a-string](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2295-replace-elements-in-an-array) |
@@ -476,6 +478,7 @@ Happy Coding! 💻
 | [0165-compare-version-numbers](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0165-compare-version-numbers) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0202-happy-number) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3884-first-matching-character-from-both-ends) |
@@ -797,6 +800,7 @@ Happy Coding! 💻
 | ------- |
 | [0141-linked-list-cycle](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0142-linked-list-cycle-ii) |
+| [0202-happy-number](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0202-happy-number) |
 ## Doubly-Linked List
 |  |
 | ------- |
