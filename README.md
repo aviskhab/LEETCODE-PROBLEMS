@@ -217,6 +217,7 @@ Happy Coding! 💻
 | [0189-rotate-array](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0200-number-of-islands) |
+| [0204-count-primes](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0204-count-primes) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
@@ -297,6 +298,7 @@ Happy Coding! 💻
 | [0172-factorial-trailing-zeroes](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0172-factorial-trailing-zeroes) |
 | [0189-rotate-array](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0202-happy-number) |
+| [0204-count-primes](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0204-count-primes) |
 | [0319-bulb-switcher](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -661,11 +663,13 @@ Happy Coding! 💻
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0204-count-primes) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0204-count-primes) |
 | [1201-ugly-number-iii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1201-ugly-number-iii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Bubble Sort
@@ -871,4 +875,16 @@ Happy Coding! 💻
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0319-bulb-switcher) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
