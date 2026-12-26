@@ -272,6 +272,7 @@ Happy Coding! 💻
 | [0187-repeated-dna-sequences](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0187-repeated-dna-sequences) |
 | [0190-reverse-bits](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0191-number-of-1-bits) |
+| [0201-bitwise-and-of-numbers-range](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0201-bitwise-and-of-numbers-range) |
 | [0672-bulb-switcher-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0672-bulb-switcher-ii) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3644-maximum-k-to-sort-a-permutation) |
 ## Math
