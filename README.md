@@ -82,6 +82,7 @@ Happy Coding! 💻
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3983-subsequence-after-one-replacement) |
 ## Dynamic Programming
 |  |
@@ -310,6 +311,7 @@ Happy Coding! 💻
 | [3411-maximum-subarray-with-equal-products](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3894-traffic-signal-color](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
@@ -526,6 +528,7 @@ Happy Coding! 💻
 | [2295-replace-elements-in-an-array](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2295-replace-elements-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
