@@ -221,6 +221,7 @@ Happy Coding! 💻
 | [0198-house-robber](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0200-number-of-islands) |
 | [0204-count-primes](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0204-count-primes) |
+| [0209-minimum-size-subarray-sum](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0209-minimum-size-subarray-sum) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
@@ -261,6 +262,7 @@ Happy Coding! 💻
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0162-find-peak-element](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0209-minimum-size-subarray-sum](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0209-minimum-size-subarray-sum) |
 | [1201-ugly-number-iii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3934-smallest-unique-subarray](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3934-smallest-unique-subarray) |
@@ -561,6 +563,7 @@ Happy Coding! 💻
 | ------- |
 | [0076-minimum-window-substring](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0076-minimum-window-substring) |
 | [0187-repeated-dna-sequences](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0187-repeated-dna-sequences) |
+| [0209-minimum-size-subarray-sum](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0209-minimum-size-subarray-sum) |
 | [2747-count-zero-request-servers](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2747-count-zero-request-servers) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -659,6 +662,7 @@ Happy Coding! 💻
 ## Prefix Sum
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0209-minimum-size-subarray-sum) |
 | [1352-product-of-the-last-k-numbers](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1352-product-of-the-last-k-numbers) |
 | [2256-minimum-average-difference](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2256-minimum-average-difference) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
