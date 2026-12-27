@@ -426,6 +426,7 @@ Happy Coding! 💻
 | [0145-binary-tree-postorder-traversal](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0200-number-of-islands) |
+| [0207-course-schedule](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0207-course-schedule) |
 | [0672-bulb-switcher-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -452,6 +453,7 @@ Happy Coding! 💻
 | [0133-clone-graph](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0133-clone-graph) |
 | [0199-binary-tree-right-side-view](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0200-number-of-islands) |
+| [0207-course-schedule](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0207-course-schedule) |
 | [0672-bulb-switcher-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -723,15 +725,18 @@ Happy Coding! 💻
 |  |
 | ------- |
 | [0133-clone-graph](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0133-clone-graph) |
+| [0207-course-schedule](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0207-course-schedule) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2097-valid-arrangement-of-pairs](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2097-valid-arrangement-of-pairs) |
 ## Topological Sort
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0207-course-schedule) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0207-course-schedule) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Binary Tree
 |  |
