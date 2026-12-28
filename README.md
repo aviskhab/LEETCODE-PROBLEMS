@@ -70,6 +70,7 @@ Happy Coding! 💻
 | [0205-isomorphic-strings](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0205-isomorphic-strings) |
 | [0208-implement-trie-prefix-tree](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0208-implement-trie-prefix-tree) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0211-design-add-and-search-words-data-structure) |
+| [0212-word-search-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0212-word-search-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
 | [1844-replace-all-digits-with-characters](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -223,6 +224,7 @@ Happy Coding! 💻
 | [0200-number-of-islands](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0200-number-of-islands) |
 | [0204-count-primes](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0204-count-primes) |
 | [0209-minimum-size-subarray-sum](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0209-minimum-size-subarray-sum) |
+| [0212-word-search-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0212-word-search-ii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
@@ -373,6 +375,7 @@ Happy Coding! 💻
 | [0130-surrounded-regions](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0130-surrounded-regions) |
 | [0174-dungeon-game](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0174-dungeon-game) |
 | [0200-number-of-islands](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0200-number-of-islands) |
+| [0212-word-search-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0212-word-search-ii) |
 | [1254-number-of-closed-islands](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1254-number-of-closed-islands) |
 | [1992-find-all-groups-of-farmland](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -397,6 +400,7 @@ Happy Coding! 💻
 | [0126-word-ladder-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0126-word-ladder-ii) |
 | [0131-palindrome-partitioning](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0131-palindrome-partitioning) |
 | [0140-word-break-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0140-word-break-ii) |
+| [0212-word-search-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0212-word-search-ii) |
 ## Algorithm X
 |  |
 | ------- |
@@ -827,6 +831,7 @@ Happy Coding! 💻
 | [0140-word-break-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0140-word-break-ii) |
 | [0208-implement-trie-prefix-tree](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0208-implement-trie-prefix-tree) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0211-design-add-and-search-words-data-structure) |
+| [0212-word-search-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0212-word-search-ii) |
 ## Brute-Force Search
 |  |
 | ------- |
