@@ -71,6 +71,7 @@ Happy Coding! 💻
 | [0208-implement-trie-prefix-tree](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0208-implement-trie-prefix-tree) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0211-design-add-and-search-words-data-structure) |
 | [0212-word-search-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0212-word-search-ii) |
+| [0214-shortest-palindrome](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0214-shortest-palindrome) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
 | [1844-replace-all-digits-with-characters](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -709,6 +710,7 @@ Happy Coding! 💻
 |  |
 | ------- |
 | [0187-repeated-dna-sequences](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0187-repeated-dna-sequences) |
+| [0214-shortest-palindrome](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0214-shortest-palindrome) |
 | [3934-smallest-unique-subarray](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3934-smallest-unique-subarray) |
 ## Suffix Array
 |  |
@@ -718,6 +720,7 @@ Happy Coding! 💻
 |  |
 | ------- |
 | [0187-repeated-dna-sequences](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0187-repeated-dna-sequences) |
+| [0214-shortest-palindrome](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0214-shortest-palindrome) |
 | [3934-smallest-unique-subarray](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3934-smallest-unique-subarray) |
 ## Least Common Multiple
 |  |
@@ -816,6 +819,7 @@ Happy Coding! 💻
 ## String Matching
 |  |
 | ------- |
+| [0214-shortest-palindrome](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0214-shortest-palindrome) |
 | [2301-match-substring-after-replacement](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2301-match-substring-after-replacement) |
 ## DP on Trees
 |  |
@@ -904,6 +908,7 @@ Happy Coding! 💻
 |  |
 | ------- |
 | [0187-repeated-dna-sequences](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0187-repeated-dna-sequences) |
+| [0214-shortest-palindrome](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0214-shortest-palindrome) |
 ## Boyer–Moore String-Search Algorithm
 |  |
 | ------- |
@@ -924,4 +929,12 @@ Happy Coding! 💻
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0204-count-primes) |
+## Manacher
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0214-shortest-palindrome) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0214-shortest-palindrome) |
 <!---LeetCode Topics End-->
