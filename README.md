@@ -232,6 +232,7 @@ Happy Coding! 💻
 | [0215-kth-largest-element-in-an-array](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0215-kth-largest-element-in-an-array) |
 | [0216-combination-sum-iii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0216-combination-sum-iii) |
 | [0217-contains-duplicate](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0217-contains-duplicate) |
+| [0218-the-skyline-problem](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0218-the-skyline-problem) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
@@ -537,6 +538,7 @@ Happy Coding! 💻
 | [0179-largest-number](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0179-largest-number) |
 | [0215-kth-largest-element-in-an-array](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0217-contains-duplicate) |
+| [0218-the-skyline-problem](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0218-the-skyline-problem) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -593,6 +595,7 @@ Happy Coding! 💻
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0215-kth-largest-element-in-an-array) |
+| [0218-the-skyline-problem](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0218-the-skyline-problem) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 ## Divide and Conquer
 |  |
@@ -607,6 +610,7 @@ Happy Coding! 💻
 | [0190-reverse-bits](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0191-number-of-1-bits) |
 | [0215-kth-largest-element-in-an-array](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0215-kth-largest-element-in-an-array) |
+| [0218-the-skyline-problem](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0218-the-skyline-problem) |
 ## Quicksort
 |  |
 | ------- |
@@ -959,4 +963,20 @@ Happy Coding! 💻
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Binary Indexed Tree
+|  |
+| ------- |
+| [0218-the-skyline-problem](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0218-the-skyline-problem) |
+## Segment Tree
+|  |
+| ------- |
+| [0218-the-skyline-problem](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0218-the-skyline-problem) |
+## Sweep Line
+|  |
+| ------- |
+| [0218-the-skyline-problem](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0218-the-skyline-problem) |
+## Ordered Set
+|  |
+| ------- |
+| [0218-the-skyline-problem](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0218-the-skyline-problem) |
 <!---LeetCode Topics End-->
