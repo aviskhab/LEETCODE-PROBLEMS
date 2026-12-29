@@ -234,6 +234,7 @@ Happy Coding! 💻
 | [0217-contains-duplicate](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0217-contains-duplicate) |
 | [0218-the-skyline-problem](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0218-the-skyline-problem) |
 | [0219-contains-duplicate-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0219-contains-duplicate-ii) |
+| [0220-contains-duplicate-iii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0220-contains-duplicate-iii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
@@ -541,6 +542,7 @@ Happy Coding! 💻
 | [0215-kth-largest-element-in-an-array](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0217-contains-duplicate) |
 | [0218-the-skyline-problem](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0218-the-skyline-problem) |
+| [0220-contains-duplicate-iii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0220-contains-duplicate-iii) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -591,6 +593,7 @@ Happy Coding! 💻
 | [0187-repeated-dna-sequences](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0187-repeated-dna-sequences) |
 | [0209-minimum-size-subarray-sum](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0209-minimum-size-subarray-sum) |
 | [0219-contains-duplicate-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0219-contains-duplicate-ii) |
+| [0220-contains-duplicate-iii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0220-contains-duplicate-iii) |
 | [2747-count-zero-request-servers](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2747-count-zero-request-servers) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -889,6 +892,7 @@ Happy Coding! 💻
 |  |
 | ------- |
 | [0164-maximum-gap](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0164-maximum-gap) |
+| [0220-contains-duplicate-iii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0220-contains-duplicate-iii) |
 ## Radix Sort
 |  |
 | ------- |
@@ -982,4 +986,5 @@ Happy Coding! 💻
 |  |
 | ------- |
 | [0218-the-skyline-problem](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0218-the-skyline-problem) |
+| [0220-contains-duplicate-iii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0220-contains-duplicate-iii) |
 <!---LeetCode Topics End-->
