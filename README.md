@@ -231,6 +231,7 @@ Happy Coding! 💻
 | [0213-house-robber-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0213-house-robber-ii) |
 | [0215-kth-largest-element-in-an-array](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0215-kth-largest-element-in-an-array) |
 | [0216-combination-sum-iii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0216-combination-sum-iii) |
+| [0217-contains-duplicate](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0217-contains-duplicate) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
@@ -356,6 +357,7 @@ Happy Coding! 💻
 | [0202-happy-number](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0205-isomorphic-strings) |
 | [0208-implement-trie-prefix-tree](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0208-implement-trie-prefix-tree) |
+| [0217-contains-duplicate](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0217-contains-duplicate) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
 | [2262-total-appeal-of-a-string](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2295-replace-elements-in-an-array) |
@@ -534,6 +536,7 @@ Happy Coding! 💻
 | [0169-majority-element](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0179-largest-number) |
 | [0215-kth-largest-element-in-an-array](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0215-kth-largest-element-in-an-array) |
+| [0217-contains-duplicate](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0217-contains-duplicate) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1385-find-the-distance-value-between-two-arrays) |
