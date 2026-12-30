@@ -72,6 +72,7 @@ Happy Coding! 💻
 | [0211-design-add-and-search-words-data-structure](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0211-design-add-and-search-words-data-structure) |
 | [0212-word-search-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0212-word-search-ii) |
 | [0214-shortest-palindrome](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0214-shortest-palindrome) |
+| [0224-basic-calculator](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0224-basic-calculator) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
 | [1844-replace-all-digits-with-characters](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -152,6 +153,7 @@ Happy Coding! 💻
 | [0150-evaluate-reverse-polish-notation](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0155-min-stack) |
 | [0173-binary-search-tree-iterator](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0173-binary-search-tree-iterator) |
+| [0224-basic-calculator](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0224-basic-calculator) |
 | [2104-sum-of-subarray-ranges](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2104-sum-of-subarray-ranges) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
@@ -327,6 +329,7 @@ Happy Coding! 💻
 | [0202-happy-number](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0204-count-primes) |
 | [0223-rectangle-area](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0223-rectangle-area) |
+| [0224-basic-calculator](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0224-basic-calculator) |
 | [0319-bulb-switcher](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -595,6 +598,7 @@ Happy Coding! 💻
 | [0143-reorder-list](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0143-reorder-list) |
 | [0203-remove-linked-list-elements](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0206-reverse-linked-list) |
+| [0224-basic-calculator](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0224-basic-calculator) |
 ## Sliding Window
 |  |
 | ------- |
