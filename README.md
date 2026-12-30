@@ -326,6 +326,7 @@ Happy Coding! 💻
 | [0189-rotate-array](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0204-count-primes) |
+| [0223-rectangle-area](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0223-rectangle-area) |
 | [0319-bulb-switcher](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -894,6 +895,7 @@ Happy Coding! 💻
 |  |
 | ------- |
 | [0149-max-points-on-a-line](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0149-max-points-on-a-line) |
+| [0223-rectangle-area](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0223-rectangle-area) |
 ## Li Chao Tree
 |  |
 | ------- |
