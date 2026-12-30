@@ -282,6 +282,7 @@ Happy Coding! 💻
 | [0162-find-peak-element](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0209-minimum-size-subarray-sum) |
+| [0222-count-complete-tree-nodes](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0222-count-complete-tree-nodes) |
 | [1201-ugly-number-iii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3934-smallest-unique-subarray](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3934-smallest-unique-subarray) |
@@ -298,6 +299,7 @@ Happy Coding! 💻
 | [0190-reverse-bits](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0191-number-of-1-bits) |
 | [0201-bitwise-and-of-numbers-range](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0201-bitwise-and-of-numbers-range) |
+| [0222-count-complete-tree-nodes](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0222-count-complete-tree-nodes) |
 | [0672-bulb-switcher-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0672-bulb-switcher-ii) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3644-maximum-k-to-sort-a-permutation) |
@@ -659,6 +661,7 @@ Happy Coding! 💻
 | [0145-binary-tree-postorder-traversal](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0145-binary-tree-postorder-traversal) |
 | [0173-binary-search-tree-iterator](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0173-binary-search-tree-iterator) |
 | [0199-binary-tree-right-side-view](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0199-binary-tree-right-side-view) |
+| [0222-count-complete-tree-nodes](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0222-count-complete-tree-nodes) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Linked List
 |  |
@@ -824,6 +827,7 @@ Happy Coding! 💻
 | [0145-binary-tree-postorder-traversal](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0145-binary-tree-postorder-traversal) |
 | [0173-binary-search-tree-iterator](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0173-binary-search-tree-iterator) |
 | [0199-binary-tree-right-side-view](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0199-binary-tree-right-side-view) |
+| [0222-count-complete-tree-nodes](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0222-count-complete-tree-nodes) |
 ## Binary Search Tree
 |  |
 | ------- |
