@@ -474,6 +474,7 @@ Happy Coding! 💻
 | [0210-course-schedule-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0210-course-schedule-ii) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0211-design-add-and-search-words-data-structure) |
 | [0226-invert-binary-tree](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0226-invert-binary-tree) |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0672-bulb-switcher-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -678,6 +679,7 @@ Happy Coding! 💻
 | [0199-binary-tree-right-side-view](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0199-binary-tree-right-side-view) |
 | [0222-count-complete-tree-nodes](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0222-count-complete-tree-nodes) |
 | [0226-invert-binary-tree](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0226-invert-binary-tree) |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Linked List
 |  |
@@ -847,6 +849,7 @@ Happy Coding! 💻
 | [0199-binary-tree-right-side-view](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0199-binary-tree-right-side-view) |
 | [0222-count-complete-tree-nodes](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0222-count-complete-tree-nodes) |
 | [0226-invert-binary-tree](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0226-invert-binary-tree) |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0230-kth-smallest-element-in-a-bst) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -857,6 +860,7 @@ Happy Coding! 💻
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0173-binary-search-tree-iterator](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0173-binary-search-tree-iterator) |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0230-kth-smallest-element-in-a-bst) |
 ## Eulerian Circuit
 |  |
 | ------- |
