@@ -244,6 +244,7 @@ Happy Coding! 💻
 | [0220-contains-duplicate-iii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0220-contains-duplicate-iii) |
 | [0221-maximal-square](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0221-maximal-square) |
 | [0228-summary-ranges](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0228-summary-ranges) |
+| [0229-majority-element-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0229-majority-element-ii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
@@ -377,6 +378,7 @@ Happy Coding! 💻
 | [0208-implement-trie-prefix-tree](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0208-implement-trie-prefix-tree) |
 | [0217-contains-duplicate](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0219-contains-duplicate-ii) |
+| [0229-majority-element-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0229-majority-element-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2262-total-appeal-of-a-string) |
@@ -562,6 +564,7 @@ Happy Coding! 💻
 | [0217-contains-duplicate](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0217-contains-duplicate) |
 | [0218-the-skyline-problem](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0218-the-skyline-problem) |
 | [0220-contains-duplicate-iii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0220-contains-duplicate-iii) |
+| [0229-majority-element-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0229-majority-element-ii) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -932,12 +935,14 @@ Happy Coding! 💻
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0229-majority-element-ii) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0229-majority-element-ii) |
 ## Iterator
 |  |
 | ------- |
