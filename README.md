@@ -789,6 +789,7 @@ Happy Coding! 💻
 | [0207-course-schedule](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0210-course-schedule-ii) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1791-find-center-of-star-graph](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1791-find-center-of-star-graph) |
 | [2097-valid-arrangement-of-pairs](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2097-valid-arrangement-of-pairs) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Topological Sort
