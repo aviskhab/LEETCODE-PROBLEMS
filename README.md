@@ -245,6 +245,7 @@ Happy Coding! 💻
 | [0221-maximal-square](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0221-maximal-square) |
 | [0228-summary-ranges](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0228-summary-ranges) |
 | [0229-majority-element-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0229-majority-element-ii) |
+| [0268-missing-number](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0268-missing-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
@@ -290,6 +291,7 @@ Happy Coding! 💻
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0209-minimum-size-subarray-sum) |
 | [0222-count-complete-tree-nodes](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0222-count-complete-tree-nodes) |
+| [0268-missing-number](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0268-missing-number) |
 | [1201-ugly-number-iii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3934-smallest-unique-subarray](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3934-smallest-unique-subarray) |
@@ -307,6 +309,7 @@ Happy Coding! 💻
 | [0191-number-of-1-bits](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0191-number-of-1-bits) |
 | [0201-bitwise-and-of-numbers-range](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0201-bitwise-and-of-numbers-range) |
 | [0222-count-complete-tree-nodes](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0222-count-complete-tree-nodes) |
+| [0268-missing-number](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0268-missing-number) |
 | [0672-bulb-switcher-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0672-bulb-switcher-ii) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3644-maximum-k-to-sort-a-permutation) |
@@ -336,6 +339,7 @@ Happy Coding! 💻
 | [0223-rectangle-area](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0223-rectangle-area) |
 | [0224-basic-calculator](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0224-basic-calculator) |
 | [0227-basic-calculator-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0227-basic-calculator-ii) |
+| [0268-missing-number](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0268-missing-number) |
 | [0319-bulb-switcher](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -379,6 +383,7 @@ Happy Coding! 💻
 | [0217-contains-duplicate](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0219-contains-duplicate-ii) |
 | [0229-majority-element-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0229-majority-element-ii) |
+| [0268-missing-number](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0268-missing-number) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2262-total-appeal-of-a-string) |
@@ -566,6 +571,7 @@ Happy Coding! 💻
 | [0218-the-skyline-problem](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0218-the-skyline-problem) |
 | [0220-contains-duplicate-iii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0220-contains-duplicate-iii) |
 | [0229-majority-element-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0229-majority-element-ii) |
+| [0268-missing-number](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0268-missing-number) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1385-find-the-distance-value-between-two-arrays) |
