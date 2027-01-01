@@ -292,6 +292,7 @@ Happy Coding! 💻
 | [0209-minimum-size-subarray-sum](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0209-minimum-size-subarray-sum) |
 | [0222-count-complete-tree-nodes](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0222-count-complete-tree-nodes) |
 | [0268-missing-number](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0278-first-bad-version) |
 | [1201-ugly-number-iii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3934-smallest-unique-subarray](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3934-smallest-unique-subarray) |
@@ -1034,4 +1035,8 @@ Happy Coding! 💻
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0225-implement-stack-using-queues) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
