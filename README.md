@@ -130,6 +130,7 @@ Happy Coding! 💻
 | [0198-house-robber](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0213-house-robber-ii) |
 | [0221-maximal-square](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0221-maximal-square) |
+| [0233-number-of-digit-one](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0233-number-of-digit-one) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -345,6 +346,7 @@ Happy Coding! 💻
 | [0224-basic-calculator](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0224-basic-calculator) |
 | [0227-basic-calculator-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0227-basic-calculator-ii) |
 | [0231-power-of-two](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0231-power-of-two) |
+| [0233-number-of-digit-one](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0233-number-of-digit-one) |
 | [0268-missing-number](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0268-missing-number) |
 | [0319-bulb-switcher](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -624,6 +626,7 @@ Happy Coding! 💻
 | [0206-reverse-linked-list](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0206-reverse-linked-list) |
 | [0224-basic-calculator](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0224-basic-calculator) |
 | [0231-power-of-two](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0231-power-of-two) |
+| [0233-number-of-digit-one](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0233-number-of-digit-one) |
 ## Sliding Window
 |  |
 | ------- |
