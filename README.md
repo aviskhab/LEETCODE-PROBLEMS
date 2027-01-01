@@ -158,6 +158,7 @@ Happy Coding! 💻
 | [0224-basic-calculator](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0224-basic-calculator) |
 | [0225-implement-stack-using-queues](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0225-implement-stack-using-queues) |
 | [0227-basic-calculator-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0227-basic-calculator-ii) |
+| [0232-implement-queue-using-stacks](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0232-implement-queue-using-stacks) |
 | [2104-sum-of-subarray-ranges](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2104-sum-of-subarray-ranges) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
@@ -730,6 +731,7 @@ Happy Coding! 💻
 | [0208-implement-trie-prefix-tree](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0208-implement-trie-prefix-tree) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0211-design-add-and-search-words-data-structure) |
 | [0225-implement-stack-using-queues](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0225-implement-stack-using-queues) |
+| [0232-implement-queue-using-stacks](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0232-implement-queue-using-stacks) |
 | [1352-product-of-the-last-k-numbers](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1352-product-of-the-last-k-numbers) |
 ## Data Stream
 |  |
@@ -1041,6 +1043,7 @@ Happy Coding! 💻
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0225-implement-stack-using-queues) |
+| [0232-implement-queue-using-stacks](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0232-implement-queue-using-stacks) |
 ## Interactive
 |  |
 | ------- |
