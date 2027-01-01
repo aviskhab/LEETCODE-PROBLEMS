@@ -44,6 +44,7 @@ Happy Coding! 💻
 | [0058-length-of-last-word](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0058-length-of-last-word) |
 | [0065-valid-number](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0065-valid-number) |
 | [0067-add-binary](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0067-add-binary) |
+| [0068-text-justification](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0068-text-justification) |
 | [0071-simplify-path](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0071-simplify-path) |
 | [0072-edit-distance](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0072-edit-distance) |
 | [0076-minimum-window-substring](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0076-minimum-window-substring) |
@@ -190,6 +191,7 @@ Happy Coding! 💻
 | [0063-unique-paths-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0066-plus-one) |
+| [0068-text-justification](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0068-text-justification) |
 | [0073-set-matrix-zeroes](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0075-sort-colors) |
@@ -589,6 +591,7 @@ Happy Coding! 💻
 | [0054-spiral-matrix](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0059-spiral-matrix-ii) |
 | [0067-add-binary](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0067-add-binary) |
+| [0068-text-justification](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0068-text-justification) |
 | [2295-replace-elements-in-an-array](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2295-replace-elements-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/3842-toggle-light-bulbs) |
