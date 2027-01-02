@@ -76,6 +76,7 @@ Happy Coding! 💻
 | [0224-basic-calculator](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0224-basic-calculator) |
 | [0227-basic-calculator-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0227-basic-calculator-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
+| [1796-second-largest-digit-in-a-string](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -394,6 +395,7 @@ Happy Coding! 💻
 | [0229-majority-element-ii](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/0268-missing-number) |
 | [1202-smallest-string-with-swaps](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
+| [1796-second-largest-digit-in-a-string](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/aviskhab/LEETCODE-PROBLEMS/tree/master/2295-replace-elements-in-an-array) |
